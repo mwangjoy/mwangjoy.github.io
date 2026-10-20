@@ -188,6 +188,15 @@ footer {
 
 .hero-links a:hover { color: var(--accent); }
 
+/* ── PhD announcement ── */
+.phd-announcement {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: -1.5rem;
+  margin-bottom: 1.5rem;
+}
+
 /* ── Section headings ── */
 .section-heading {
   font-size: 1.1rem;
